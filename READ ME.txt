@@ -1,0 +1,17 @@
+CrOss Ver 7.0 Release
+
+Please note this is a NON final release.
+There may be bugs, errors, or spelling errors.
+
+Do not depend on this version even though it is not a dev release.
+
+PRESS TAB to select the input field.
+
+Also note:
+
+There is an auto performance reducer that will make the termanal dissapear when your mouse is not on the page.
+
+Warning to any phtosensitive users:
+flashing lights and fast moving imagery.
+
+9/30/2022

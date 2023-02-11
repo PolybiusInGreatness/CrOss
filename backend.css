@@ -1,0 +1,73 @@
+@charset "utf-8";
+/* CSS Document */
+
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&display=swap');
+
+		*, ::before, ::after {
+			box-sizing: border-box;
+			margin: 0;
+			font-family: 'IBM Plex Mono', monospace;
+			user-select: none;
+			color: white;
+			font-size: 15pt;
+			line-height: 30px;
+            
+            
+		}
+
+       		body {
+            		padding: 20px;
+			overflow-x: hidden;
+		
+       		}
+        
+	
+		body * {
+			overflow: unset;
+            
+		}
+
+		.inline {
+			display: inline;
+		}
+            
+        	
+		#previoustext {
+			display: block;
+			
+			
+		}
+        
+        #cursor-section {
+            position: relative;
+            
+        }
+        
+        #cursor-section > * {
+            display: inline-block;
+        }
+        
+		
+	#inputer {
+		background: transparent;
+		min-width: 0.1em;
+           	outline: none;
+		text-align: center;
+           	display: none;
+          	cursor: default;            
+            
+		}
+	#inputer:focus #dos-cursor {
+		color: red !important; 
+	}
+                		
+	#dos-cursor {
+		font-weight: bold;
+           	display: none;
+                        
+		}
+        
+        #dos-fakecursor {
+            display: none;
+            
+        }
